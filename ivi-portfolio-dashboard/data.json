@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "source": "prepare_data + ivi_model + views_and_moves",
+    "updated": "2026-02-03"
+  },
+  "kpis": {
+    "aggregateIVI": 70.51,
+    "aggregateIVIStatus": "Good",
+    "lossRatio": 5.3,
+    "lossRatioStatus": "Stable",
+    "retentionProbability": 84.2,
+    "retentionProbabilityStatus": "Safe"
+  },
+  "trend": [
+    {
+      "year": 2022,
+      "ivi": 65.2
+    },
+    {
+      "year": 2023,
+      "ivi": 67.8
+    },
+    {
+      "year": 2024,
+      "ivi": 70.51
+    }
+  ],
+  "departmentalFocus": {
+    "category": "Retention Strategy",
+    "items": [
+      {
+        "name": "Top 10 Renewals",
+        "retentionProbability": 92,
+        "highlight": true
+      },
+      {
+        "name": "At-Risk Contracts",
+        "retentionProbability": 68,
+        "highlight": false
+      }
+    ]
+  },
+  "alert": {
+    "title": "System Alert",
+    "message": "Loss Ratio Spike: SABIC Industrial (2.1% WoW)",
+    "type": "risk"
+  },
+  "views": {
+    "finance": {
+      "label": "Finance View",
+      "kpis": [
+        "U1_Loss_Ratio",
+        "U5_Excessive_Billing",
+        "U3_Unit_Cost",
+        "E2_PreAuth_Rejection"
+      ]
+    },
+    "hr": {
+      "label": "HR & Medical View",
+      "kpis": [
+        "H4_Chronic",
+        "H7_Maternity",
+        "H5_Complexity",
+        "U7_Outpatient_Share"
+      ]
+    },
+    "operations": {
+      "label": "Operations View",
+      "kpis": [
+        "E2_Counter_Friction",
+        "E8_Response_Time",
+        "E1_Cashback_Speed",
+        "E7_Backlog"
+      ]
+    }
+  }
+}

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IVI Portfolio Dashboard | Bupa Arabia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Left Navigation Panel -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <img src="assets/logo.png" alt="Bupa Arabia" class="logo-icon" />
+      <span class="brand-name">Bupa Arabia</span>
+      <span class="system-name">IVI SYSTEM</span>
+    </div>
+    <nav class="sidebar-nav">
+      <span class="nav-label">NAVIGATION</span>
+      <a href="#" class="nav-item active" data-page="overview">
+        <span class="nav-icon">◫</span>
+        Portfolio Overview
+      </a>
+      <a href="#" class="nav-item" data-page="client360">
+        <span class="nav-icon">🔍</span>
+        Client 360
+      </a>
+      <a href="#" class="nav-item" data-page="predictive">
+        <span class="nav-icon">📈</span>
+        Predictive Engine
+      </a>
+      <a href="#" class="nav-item" data-page="risk">
+        <span class="nav-icon">🛡</span>
+        Risk Matrix
+      </a>
+      <a href="#" class="nav-item" data-page="benchmark">
+        <span class="nav-icon">↗</span>
+        Benchmarking
+      </a>
+    </nav>
+    <div class="sidebar-roles">
+      <span class="nav-label">SWITCH ROLE</span>
+      <button type="button" class="role-item active" data-dept="operations">Operations View (E)</button>
+      <button type="button" class="role-item" data-dept="finance">Finance View (U)</button>
+      <button type="button" class="role-item">IT & Digital View</button>
+      <button type="button" class="role-item" data-dept="hr">HR View (H)</button>
+    </div>
+    <div class="sidebar-user">
+      <div class="user-avatar">JD</div>
+      <div class="user-info">
+        <span class="user-name">John Doe</span>
+        <span class="user-role">Senior Executive</span>
+      </div>
+      <button type="button" class="user-logout" aria-label="Logout">→</button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="topbar">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="text" class="search-input" id="searchContract" placeholder="Search Contract ID (e.g. 136225600)..." />
+      </div>
+      <div class="filters-wrap">
+        <select class="filter-select" id="yearFilter" aria-label="Year">
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+          <option value="2022">2022</option>
+        </select>
+        <select class="filter-select" id="deptFilter" aria-label="Department">
+          <option value="">All Departments</option>
+          <option value="finance">Finance (U)</option>
+          <option value="hr">HR (H)</option>
+          <option value="operations">Operations (E)</option>
+        </select>
+      </div>
+      <button type="button" class="btn-primary">Executive Dashboard</button>
+    </header>
+
+    <div class="page-body">
+      <h1 class="page-title">Portfolio Overview – Bupa Performance</h1>
+
+      <!-- Page: Overview -->
+      <div class="page-panel active" id="panel-overview">
+        <!-- Hero: The Big 4 -->
+        <section class="hero-section">
+          <h2 class="section-heading">Top Hero Metrics (The Big 4)</h2>
+          <div class="hero-grid">
+            <article class="hero-card">
+              <span class="hero-icon">💰</span>
+              <span class="hero-label">Total Earned Premium</span>
+              <span class="hero-value" id="hero-premium">—</span>
+              <span class="hero-sublabel">Financial Strength</span>
+            </article>
+            <article class="hero-card">
+              <span class="hero-icon">👥</span>
+              <span class="hero-label">Total Members</span>
+              <span class="hero-value" id="hero-members">—</span>
+              <span class="hero-sublabel">Market Reach</span>
+            </article>
+            <article class="hero-card">
+              <span class="hero-icon">↗</span>
+              <span class="hero-label">Overall Loss Ratio</span>
+              <span class="hero-value" id="hero-loss">—</span>
+              <span class="hero-sublabel">Profitability</span>
+            </article>
+            <article class="hero-card">
+              <span class="hero-icon">📋</span>
+              <span class="hero-label">Total Claims</span>
+              <span class="hero-value" id="hero-claims">—</span>
+              <span class="hero-sublabel">Operations Scale</span>
+            </article>
+          </div>
+        </section>
+
+        <!-- Section A: Financial & Utilization (Finance U / HR H) -->
+        <section class="perf-section" id="overview-sectionA" data-dept="finance hr">
+          <h2 class="section-heading">Section A: Financial & Utilization</h2>
+          <div class="perf-grid">
+            <div class="perf-item">
+              <span class="perf-label">Net Billed</span>
+              <span class="perf-value" id="perf-netBilled">—</span>
+            </div>
+            <div class="perf-item">
+              <span class="perf-label">Medical Spend Split</span>
+              <span class="perf-value" id="perf-op">—</span> Outpatient
+              <span class="perf-value" id="perf-ip">—</span> Inpatient
+            </div>
+            <div class="perf-item">
+              <span class="perf-label">Chronic Claims Rate</span>
+              <span class="perf-value" id="perf-chronic">—</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section B: Operational Efficiency (Operations E) -->
+        <section class="perf-section" id="overview-sectionB" data-dept="operations">
+          <h2 class="section-heading">Section B: Operational Efficiency</h2>
+          <div class="perf-grid">
+            <div class="perf-item">
+              <span class="perf-label">Claim Rejection Rate</span>
+              <span class="perf-value" id="perf-rejection">—</span>
+            </div>
+            <div class="perf-item">
+              <span class="perf-label">Pre-Auth Rejection (Line)</span>
+              <span class="perf-value" id="perf-preAuth">—</span>
+            </div>
+            <div class="perf-item">
+              <span class="perf-label">Avg. Reimbursement</span>
+              <span class="perf-value" id="perf-reimb">—</span> days
+            </div>
+          </div>
+        </section>
+
+        <!-- Section C: Customer Excellence (Operations E) -->
+        <section class="perf-section" id="overview-sectionC" data-dept="operations">
+          <h2 class="section-heading">Section C: Customer Excellence</h2>
+          <div class="perf-grid">
+            <div class="perf-item">
+              <span class="perf-label">Total Calls</span>
+              <span class="perf-value" id="perf-calls">—</span>
+            </div>
+            <div class="perf-item">
+              <span class="perf-label">Complaint Rate</span>
+              <span class="perf-value" id="perf-complaint">—</span>
+            </div>
+            <div class="perf-item">
+              <span class="perf-label">Unresolved Rate</span>
+              <span class="perf-value" id="perf-unresolved">—</span>
+            </div>
+            <div class="perf-item">
+              <span class="perf-label">Avg. Resolution Time</span>
+              <span class="perf-value" id="perf-resolution">—</span> hrs
+            </div>
+          </div>
+        </section>
+
+        <!-- Chart + Client List -->
+        <section class="content-grid">
+          <div class="panel chart-panel">
+            <h2 class="panel-title">IVI Portfolio Trend (Actual 2022–2024)</h2>
+            <div class="chart-wrap">
+              <canvas id="trendChart" width="600" height="280"></canvas>
+            </div>
+          </div>
+          <div class="panel client-panel">
+            <h2 class="panel-title">Clients – Select for IVI & 12 Features</h2>
+            <p class="panel-subtitle">Click a client to see score and H / E / U features</p>
+            <div class="client-list" id="clientList"></div>
+            <div class="client-detail" id="clientDetail">
+              <p class="client-detail-placeholder">Select a client from the list</p>
+              <div class="client-ivi-score" id="clientIviScore" style="display:none;"></div>
+              <div class="client-features" id="clientFeatures" style="display:none;"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Recommendations -->
+        <section class="recommendations-section">
+          <h2 class="section-heading">Recommendations</h2>
+          <p class="recommendations-desc">Based on current data and selected department</p>
+          <ul class="recommendations-list" id="recommendationsList"></ul>
+        </section>
+      </div>
+
+      <!-- Client 360 -->
+      <div class="page-panel" id="panel-client360">
+        <h2 class="page-title">Client 360</h2>
+        <p class="panel-subtitle">Select a client to see full IVI score and 12 features (H / E / U)</p>
+        <div class="content-grid">
+          <div class="panel">
+            <h3 class="section-heading">Clients</h3>
+            <div class="client-list" id="client360List"></div>
+          </div>
+          <div class="panel">
+            <h3 class="section-heading">Client detail</h3>
+            <div id="client360Detail">
+              <p class="client-detail-placeholder">Select a client from the list</p>
+              <div id="client360Score" style="display:none;"></div>
+              <div id="client360Features" style="display:none;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Predictive Engine -->
+      <div class="page-panel" id="panel-predictive">
+        <h2 class="page-title">Predictive Engine</h2>
+        <p class="panel-subtitle">IVI trend and predicted score for next period</p>
+        <div class="panel chart-panel">
+          <div class="chart-wrap">
+            <canvas id="predictiveChart" width="600" height="280"></canvas>
+          </div>
+          <p class="predictive-note" id="predictiveNote"></p>
+        </div>
+      </div>
+      <!-- Risk Matrix -->
+      <div class="page-panel" id="panel-risk">
+        <h2 class="page-title">Risk Matrix</h2>
+        <p class="panel-subtitle">Clients with elevated risk indicators (Loss Ratio, Rejection, Unresolved)</p>
+        <div class="panel">
+          <div class="table-wrap">
+            <table class="data-table" id="riskTable">
+              <thead><tr><th>Client</th><th>IVI</th><th>Loss Ratio</th><th>PreAuth Rej.</th><th>Unresolved</th><th>Risk</th></tr></thead>
+              <tbody id="riskTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <!-- Benchmarking -->
+      <div class="page-panel" id="panel-benchmark">
+        <h2 class="page-title">Benchmarking</h2>
+        <p class="panel-subtitle">Clients vs portfolio average</p>
+        <div class="panel">
+          <div class="table-wrap">
+            <table class="data-table" id="benchmarkTable">
+              <thead><tr><th>Client</th><th>IVI</th><th>U1 Loss</th><th>E2 PreAuth</th><th>H4 Chronic</th><th>vs Avg</th></tr></thead>
+              <tbody id="benchmarkTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="system-alert" id="systemAlert">
+    <span class="alert-icon">🛡</span>
+    <div class="alert-content">
+      <strong>System Alert</strong>
+      <p id="alertMessage">Loss Ratio Spike: SABIC Industrial (2.1% WoW)</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

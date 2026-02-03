@@ -1,0 +1,191 @@
+{
+  "meta": { "source": "IVI model + Bupa Performance", "updated": "2025-02-04" },
+  "years": [2022, 2023, 2024],
+  "overviewByYear": {
+    "2024": {
+      "hero": {
+        "totalEarnedPremium": "1,245.2M SAR",
+        "totalMembers": "2,847,320",
+        "overallLossRatio": "5.3%",
+        "totalClaims": "1,892,450"
+      },
+      "sectionA": {
+        "netBilled": "66.1M SAR",
+        "medicalSpendOutpatient": "58%",
+        "medicalSpendInpatient": "42%",
+        "chronicClaimsRate": "12.4%"
+      },
+      "sectionB": {
+        "claimRejectionRate": "3.2%",
+        "preAuthRejectionRate": "1.8%",
+        "avgReimbursementDays": "4.2"
+      },
+      "sectionC": {
+        "totalCalls": "284,520",
+        "complaintRate": "2.1%",
+        "unresolvedRate": "5.4%",
+        "avgResolutionTimeHours": "18.2"
+      }
+    },
+    "2023": {
+      "hero": {
+        "totalEarnedPremium": "1,180.5M SAR",
+        "totalMembers": "2,721,100",
+        "overallLossRatio": "5.8%",
+        "totalClaims": "1,756,200"
+      },
+      "sectionA": {
+        "netBilled": "68.5M SAR",
+        "medicalSpendOutpatient": "56%",
+        "medicalSpendInpatient": "44%",
+        "chronicClaimsRate": "13.1%"
+      },
+      "sectionB": {
+        "claimRejectionRate": "3.5%",
+        "preAuthRejectionRate": "2.0%",
+        "avgReimbursementDays": "4.5"
+      },
+      "sectionC": {
+        "totalCalls": "268,400",
+        "complaintRate": "2.3%",
+        "unresolvedRate": "6.1%",
+        "avgResolutionTimeHours": "19.5"
+      }
+    },
+    "2022": {
+      "hero": {
+        "totalEarnedPremium": "1,095.0M SAR",
+        "totalMembers": "2,580,000",
+        "overallLossRatio": "6.2%",
+        "totalClaims": "1,620,800"
+      },
+      "sectionA": {
+        "netBilled": "67.9M SAR",
+        "medicalSpendOutpatient": "54%",
+        "medicalSpendInpatient": "46%",
+        "chronicClaimsRate": "13.8%"
+      },
+      "sectionB": {
+        "claimRejectionRate": "3.9%",
+        "preAuthRejectionRate": "2.3%",
+        "avgReimbursementDays": "4.8"
+      },
+      "sectionC": {
+        "totalCalls": "252,100",
+        "complaintRate": "2.5%",
+        "unresolvedRate": "6.8%",
+        "avgResolutionTimeHours": "21.2"
+      }
+    }
+  },
+  "clients": [
+    {
+      "id": "136225600",
+      "name": "SABIC Industrial",
+      "iviScore": 72.4,
+      "iviStatus": "Good",
+      "features": {
+        "H4_chronicRate": 11.2,
+        "H5_diagnosisDiversity": 0.34,
+        "H7_maternityRate": 4.1,
+        "H2_inpatientRate": 38,
+        "E2_preAuthRejection": 1.2,
+        "E8_callResolutionHours": 16.5,
+        "E1_reimbursementDays": 3.8,
+        "E7_unresolvedCallRate": 4.2,
+        "U5_excessiveBillingFlag": 2.1,
+        "U7_outpatientCostShare": 62,
+        "U1_lossRatio": 4.8,
+        "U3_unitCostPerVisit": 245
+      }
+    },
+    {
+      "id": "136225601",
+      "name": "Aramco",
+      "iviScore": 78.1,
+      "iviStatus": "Excellent",
+      "features": {
+        "H4_chronicRate": 9.8,
+        "H5_diagnosisDiversity": 0.29,
+        "H7_maternityRate": 3.2,
+        "H2_inpatientRate": 35,
+        "E2_preAuthRejection": 0.9,
+        "E8_callResolutionHours": 12.1,
+        "E1_reimbursementDays": 3.2,
+        "E7_unresolvedCallRate": 3.1,
+        "U5_excessiveBillingFlag": 1.5,
+        "U7_outpatientCostShare": 65,
+        "U1_lossRatio": 4.2,
+        "U3_unitCostPerVisit": 228
+      }
+    },
+    {
+      "id": "136225602",
+      "name": "STC",
+      "iviScore": 65.3,
+      "iviStatus": "Fair",
+      "features": {
+        "H4_chronicRate": 14.1,
+        "H5_diagnosisDiversity": 0.41,
+        "H7_maternityRate": 5.2,
+        "H2_inpatientRate": 44,
+        "E2_preAuthRejection": 2.8,
+        "E8_callResolutionHours": 22.3,
+        "E1_reimbursementDays": 5.1,
+        "E7_unresolvedCallRate": 7.2,
+        "U5_excessiveBillingFlag": 3.4,
+        "U7_outpatientCostShare": 54,
+        "U1_lossRatio": 6.2,
+        "U3_unitCostPerVisit": 268
+      }
+    },
+    {
+      "id": "136225603",
+      "name": "Ma'aden",
+      "iviScore": 69.8,
+      "iviStatus": "Good",
+      "features": {
+        "H4_chronicRate": 12.5,
+        "H5_diagnosisDiversity": 0.36,
+        "H7_maternityRate": 4.5,
+        "H2_inpatientRate": 40,
+        "E2_preAuthRejection": 1.9,
+        "E8_callResolutionHours": 19.2,
+        "E1_reimbursementDays": 4.5,
+        "E7_unresolvedCallRate": 5.8,
+        "U5_excessiveBillingFlag": 2.8,
+        "U7_outpatientCostShare": 58,
+        "U1_lossRatio": 5.5,
+        "U3_unitCostPerVisit": 252
+      }
+    }
+  ],
+  "trend": [
+    { "year": 2022, "ivi": 65.2 },
+    { "year": 2023, "ivi": 67.8 },
+    { "year": 2024, "ivi": 70.51 }
+  ],
+  "departmentViews": {
+    "finance": { "label": "Finance (U)", "letters": ["U"], "kpis": ["U1_lossRatio", "U5_excessiveBillingFlag", "U3_unitCostPerVisit", "U7_outpatientCostShare"] },
+    "hr": { "label": "HR (H)", "letters": ["H"], "kpis": ["H4_chronicRate", "H5_diagnosisDiversity", "H7_maternityRate", "H2_inpatientRate"] },
+    "operations": { "label": "Operations (E)", "letters": ["E"], "kpis": ["E2_preAuthRejection", "E8_callResolutionHours", "E1_reimbursementDays", "E7_unresolvedCallRate"] }
+  },
+  "recommendations": {
+    "finance": [
+      "Loss ratio above 5% for 2 clients — review pricing and utilization.",
+      "Excessive billing flag elevated for STC — audit provider bills.",
+      "Increase outpatient share to reduce inpatient cost (target 65%)."
+    ],
+    "hr": [
+      "Chronic condition rate high for STC — recommend disease management program.",
+      "Maternity rate above portfolio average — enhance maternity benefits design.",
+      "Diagnosis diversity high — ensure network adequacy for complex cases."
+    ],
+    "operations": [
+      "Pre-Auth rejection rate elevated — streamline approval workflow.",
+      "Unresolved call rate high for STC — increase support capacity.",
+      "Avg reimbursement speed above 5 days for 1 client — optimize processing."
+    ]
+  },
+  "alert": { "title": "System Alert", "message": "Loss Ratio Spike: SABIC Industrial (2.1% WoW)", "type": "risk" }
+}
